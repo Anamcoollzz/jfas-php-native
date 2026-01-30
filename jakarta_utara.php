@@ -64,7 +64,7 @@
 				<p class = "align textBerjalan">
 				<marquee>
 					<?php
-						$connect = mysql_connect("localhost", "root", "");
+						$connect = mysql_connect("localhost", "root", "root");
 				
 						if (!$connect)
 							die('Koneksi ke database gagal: ' .mysql_error());
@@ -105,7 +105,7 @@
 					<br>
 					
 					<?php
-						$connect = mysql_connect("localhost", "root", "");
+						$connect = mysql_connect("localhost", "root", "root");
 				
 						if (!$connect)
 							die('Koneksi ke database gagal: ' .mysql_error());

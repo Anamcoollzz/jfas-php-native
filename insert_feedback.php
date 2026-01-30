@@ -229,7 +229,7 @@
 		</div>
 		<div style = "position:absolute; margin-top:-600px; margin-left:150px;">
 			<?php
-				$connect = mysql_connect("localhost", "root", "");
+				$connect = mysql_connect("localhost", "root", "root");
 				
 				if (!$connect)
 					die('Koneksi ke database gagal: ' .mysql_error());

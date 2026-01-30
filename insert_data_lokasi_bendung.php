@@ -283,7 +283,7 @@
 		</div>
 		<div style = "position:absolute; margin-left:150px; margin-top:-1550px">
 			<?php
-				$connect = mysql_connect("localhost", "root", "");
+				$connect = mysql_connect("localhost", "root", "root");
 				
 				if (!$connect)
 					die('Koneksi ke database gagal: ' .mysql_error());
